@@ -1,4 +1,4 @@
 # darken-cs16-updates
 
-Current release: v18.5 (build 1805)
+Current release: v18.6 (build 1806)
 

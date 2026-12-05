@@ -1,7 +1,7 @@
 {
-    "version":  1805,
-    "label":  "v18.5",
-    "size":  160256,
-    "sha256":  "7d5d82113aa9b9c95fbfcd484cb6c0f102d0437fc32f0ae65382e663c7c11e33",
+    "version":  1806,
+    "label":  "v18.6",
+    "size":  163328,
+    "sha256":  "ffdcc33ef8d47bb481442feed991e3a8d8861260abb31780c890a9e36de36bca",
     "url":  "https://raw.githubusercontent.com/Cyber05CC/darken-cs16-updates/main/ollie_esp.asi"
 }
